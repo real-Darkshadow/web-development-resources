@@ -491,6 +491,7 @@ Initially created by [Marko](https://markodenic.com) at [Web Development Resourc
 | [SEOTester](https://seotest.me/)                         |
 | [CORS-Tester](https://cors-error.dev/cors-tester/)       |
 | [Foglift](https://foglift.io)                            |
+| [Verpeak AI Bots Checker](https://verpeak.com/tools/ai-bots-checker) |
 
 [⬆ back to top](#table-of-contents)
 
